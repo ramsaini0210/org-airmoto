@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://org-airmoto.onrender.com/sitemap.xml
